@@ -1,0 +1,8 @@
+{
+  "/exam/[examId]/results/page": "app/exam/[examId]/results/page.js",
+  "/study-plans/new/page": "app/study-plans/new/page.js",
+  "/study-plans/page": "app/study-plans/page.js",
+  "/study-plans/[id]/page": "app/study-plans/[id]/page.js",
+  "/exam/[examId]/page": "app/exam/[examId]/page.js",
+  "/dashboard/page": "app/dashboard/page.js"
+}

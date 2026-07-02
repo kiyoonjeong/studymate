@@ -1,0 +1,17 @@
+# Ignore the local environment variables file
+.env
+# Ignore any other variations (like .env.local or .env.production)
+.env.*
+# Do NOT ignore the example template file
+!.env.example
+#MCP
+.mcp.*
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.DS_Store
